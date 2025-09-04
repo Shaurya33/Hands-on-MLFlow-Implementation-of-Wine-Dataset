@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/413420669176509485/ee562d31286843568c84b5e2b8aa4388/artifacts
+end_time: 1757008755090
+entry_point_name: ''
+experiment_id: '413420669176509485'
+lifecycle_stage: active
+run_id: ee562d31286843568c84b5e2b8aa4388
+run_name: legendary-crow-507
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757008748959
+status: 3
+tags: []
+user_id: shaur
