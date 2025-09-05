@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/1c18cfea8bb44ff9b8f820f6149fbe40/artifacts
+end_time: 1757086453636
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 1c18cfea8bb44ff9b8f820f6149fbe40
+run_name: ambitious-skink-834
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453556
+status: 3
+tags: []
+user_id: shaur

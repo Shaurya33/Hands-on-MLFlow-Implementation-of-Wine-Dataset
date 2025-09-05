@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/4aba9afe9d684f8dba0a1213cc51db85/artifacts
+end_time: 1757086453138
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 4aba9afe9d684f8dba0a1213cc51db85
+run_name: omniscient-snake-791
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453056
+status: 3
+tags: []
+user_id: shaur

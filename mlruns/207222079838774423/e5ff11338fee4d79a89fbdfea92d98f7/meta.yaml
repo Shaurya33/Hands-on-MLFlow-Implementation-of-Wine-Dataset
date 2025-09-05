@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/e5ff11338fee4d79a89fbdfea92d98f7/artifacts
+end_time: 1757086453967
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: e5ff11338fee4d79a89fbdfea92d98f7
+run_name: adventurous-ox-203
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453889
+status: 3
+tags: []
+user_id: shaur

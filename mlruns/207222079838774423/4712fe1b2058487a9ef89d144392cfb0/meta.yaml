@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/4712fe1b2058487a9ef89d144392cfb0/artifacts
+end_time: 1757086453025
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 4712fe1b2058487a9ef89d144392cfb0
+run_name: defiant-pug-460
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086452945
+status: 3
+tags: []
+user_id: shaur

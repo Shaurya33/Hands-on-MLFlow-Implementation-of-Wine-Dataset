@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/cd6bf6fc8a6e4feab4e008cca8406607/artifacts
+end_time: 1757086453860
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: cd6bf6fc8a6e4feab4e008cca8406607
+run_name: delicate-hound-450
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453776
+status: 3
+tags: []
+user_id: shaur

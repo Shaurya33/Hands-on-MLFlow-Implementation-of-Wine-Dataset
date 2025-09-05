@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/a360899078ad4667bc123cbfe97709eb/artifacts
+end_time: 1757086453747
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: a360899078ad4667bc123cbfe97709eb
+run_name: silent-grouse-167
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453670
+status: 3
+tags: []
+user_id: shaur

@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/edf4bd57bbee476ca5d9d4311bc49bb4/artifacts
+end_time: 1757086452912
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: edf4bd57bbee476ca5d9d4311bc49bb4
+run_name: hilarious-hawk-256
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086452832
+status: 3
+tags: []
+user_id: shaur

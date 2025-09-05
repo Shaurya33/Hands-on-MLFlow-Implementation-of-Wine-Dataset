@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/8d21d0b255de4666a4287194f4015581/artifacts
+end_time: 1757086452804
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 8d21d0b255de4666a4287194f4015581
+run_name: abrasive-cow-487
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086452723
+status: 3
+tags: []
+user_id: shaur

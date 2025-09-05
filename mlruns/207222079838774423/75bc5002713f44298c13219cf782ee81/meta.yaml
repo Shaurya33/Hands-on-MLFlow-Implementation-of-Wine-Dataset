@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/75bc5002713f44298c13219cf782ee81/artifacts
+end_time: 1757086459927
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 75bc5002713f44298c13219cf782ee81
+run_name: serious-rook-111
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086447252
+status: 3
+tags: []
+user_id: shaur

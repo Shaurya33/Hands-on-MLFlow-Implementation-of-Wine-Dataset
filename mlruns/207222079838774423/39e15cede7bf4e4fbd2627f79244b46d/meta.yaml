@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/39e15cede7bf4e4fbd2627f79244b46d/artifacts
+end_time: 1757086453403
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: 39e15cede7bf4e4fbd2627f79244b46d
+run_name: charming-snipe-438
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453314
+status: 3
+tags: []
+user_id: shaur

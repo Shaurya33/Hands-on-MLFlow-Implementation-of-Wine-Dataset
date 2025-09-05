@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/207222079838774423/e5dd31bad1334999a4806be2b856e99f/artifacts
+end_time: 1757086453273
+entry_point_name: ''
+experiment_id: '207222079838774423'
+lifecycle_stage: active
+run_id: e5dd31bad1334999a4806be2b856e99f
+run_name: bemused-calf-338
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757086453170
+status: 3
+tags: []
+user_id: shaur
